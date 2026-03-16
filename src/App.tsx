@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import todoClient from './api/todoClient';
+// import todoClient from './api/todoClient';
 import { getTodoList, createTodo, removeTodo } from './api/todoService'; // 先ほど作った関数をインポート
 import { CheckCircle2, Circle, Trash2, Plus } from 'lucide-react';
 
